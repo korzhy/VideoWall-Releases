@@ -10,12 +10,13 @@
 
 ![Thumbnail grid with color labels, ratings and numbers, two folder tabs, and a paused preview on the right](images/workflow-en.jpg)
 
-*Color borders separate groups, stars show ratings, and numbers help set a viewing order. The preview is on the right, with another folder (B-roll) open in the next tab.*
+*Color borders mark groups. Tiles show ratings, numbers, duration, and a green annotation. The preview on the right has its controls above the video and the progress bar below.*
 
 ## Features
 
 - **Clip preview.** **Ctrl+O** opens a folder. By default, a double-click opens the preview beside the grid. **Space** plays or pauses and **PgUp / PgDn** steps through clips.
 - **Labels, ratings, and order.** **Alt+1–5** assigns a color label, **Ctrl+1–5** sets a rating, and **N** numbers selected clips. The grid can be sorted by rating or number.
+- **Tile annotations.** Press **F2** to write directly on the tile. Moving focus away saves the text. **Ctrl+Z** and **Ctrl+Y** undo and redo annotation changes.
 - **Folder tabs.** **Ctrl+T** opens a folder in a new tab and **Ctrl+Tab** switches tabs. Each tab keeps its search, selection, scroll position, and preview position for the session. A restored preview stays paused.
 - **Drag and drop to other apps.** Tiles and preview videos can be dragged into apps that accept video files, such as Clipchamp. **✓** marks a clip as used. Settings can apply that mark automatically after an accepted drop. When ClipTrellis advances automatically, the next clip opens paused.
 

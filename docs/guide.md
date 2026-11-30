@@ -19,7 +19,11 @@
 | Give candidates a rating | **Ctrl+1–5** sets a rating. **Shift+R** or **Clear rating** in the tile menu removes it. Both work on a selection. |
 | Label clips by scene | **Alt+1–5** assigns a color. **Alt+0** clears the label. **Ctrl+G** toggles grouping by color. |
 | Number candidates | Select the clips and press **N**. It numbers the unnumbered clips in the selection. If they're all numbered, **N** clears the numbers. Select a single clip and press **Shift+N** to enter a specific number. |
-| Change what comes first | Open **Sort** with **Alt+S** and choose an order, such as highest rated first. Drag tiles within the grid to set a manual order. Manual order pauses automatic grouping. |
+| Change what comes first | Open **Sort** with **Alt+S** or drag tiles within the grid to set a manual order. **Ctrl+G** also groups clips in manual order. Toggle it off to return to the saved layout. |
+| Annotate a clip | Press **F2** on a selected tile. Move focus away or press **Enter** to save. **Esc** cancels. **Ctrl+Z / Ctrl+Y** undo and redo. |
+| Fit the grid | **Ctrl+Shift+F** fills the available width. Settings also offers fitting without scrolling. |
+
+Settings lets you adjust the annotation font, hide tile durations, and choose the standard resolution. Tiles mark clips that differ from **720p** by default. **Auto by folder** uses the most common resolution in a sample of the folder.
 
 **Ctrl+F** opens file name search. Multiple names or paths can be entered one per line. **F1** opens the full shortcut list.
 
@@ -44,6 +48,8 @@ The active folder refreshes when files change. When you return to a background t
 ## Formats and playback
 
 ClipTrellis lists files with the extensions `MP4`, `M4V`, `MOV`, `MKV`, `WEBM`, `AVI`, `WMV`, `MPEG`, `MPG`, `TS`, `MTS`, `M2TS` and `3GP`. Preview playback depends on the codecs available in Windows. If one file fails, try a known-good MP4 in the same folder and open the problem file in a Windows player to narrow down the cause.
+
+The preview slider adjusts volume. The arrow on the video controls moves the panel above or below the video while the progress bar stays at the bottom.
 
 **Settings** offers single- or double-click to open a clip, autoplay when opened manually, and options for hover playback. **Settings → Interface language** switches languages. Changes take effect after restarting the app.
 
