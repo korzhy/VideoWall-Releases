@@ -3,32 +3,32 @@
    Pure CSS, mobile-first, accessible focus states, zero horizontal overflow from 360px upward. */
 
 :root {
-  color-scheme: dark;
-  --bg: #0b0e14;
-  --bg-elevated: #121722;
-  --bg-surface: #171e2c;
-  --bg-inset: #0e131d;
-  --border: rgba(148, 163, 184, 0.16);
-  --border-strong: rgba(148, 163, 184, 0.28);
-  --text: #eef2f8;
-  --text-strong: #ffffff;
+  color-scheme: light dark;
+  --bg: light-dark(#f7f8fc, #0b0e14);
+  --bg-elevated: light-dark(#ffffff, #121722);
+  --bg-surface: light-dark(#eef0fa, #171e2c);
+  --bg-inset: light-dark(#f1f3fb, #0e131d);
+  --border: light-dark(#d3d9eb, rgba(148, 163, 184, 0.16));
+  --border-strong: light-dark(#adb7d3, rgba(148, 163, 184, 0.28));
+  --text: light-dark(#26304b, #eef2f8);
+  --text-strong: light-dark(#141d35, #ffffff);
   --on-accent: #ffffff;
-  --link-hover: #c7d2fe;
-  --header-bg: rgba(11, 14, 20, 0.88);
-  --glow-primary: rgba(79, 70, 229, 0.2);
-  --glow-secondary: rgba(99, 102, 241, 0.08);
-  --handoff-tint: rgba(79, 70, 229, 0.16);
-  --shot-outline: rgba(255, 255, 255, 0.05);
-  --meta-underline: rgba(182, 194, 212, 0.3);
-  --button-shadow: 0 8px 24px rgba(79, 70, 229, 0.32);
-  --text-muted: #b6c2d4;
-  --text-subtle: #94a3b8;
-  --accent: #4f46e5;
-  --accent-hover: #4338ca;
-  --accent-text: #a5b4fc;
-  --accent-border: rgba(129, 140, 248, 0.38);
-  --shadow-lg: 0 24px 60px rgba(3, 6, 14, 0.65);
-  --shadow-md: 0 12px 32px rgba(3, 6, 14, 0.45);
+  --link-hover: light-dark(#302582, #c7d2fe);
+  --header-bg: light-dark(rgba(247, 248, 252, 0.95), rgba(11, 14, 20, 0.88));
+  --glow-primary: light-dark(rgba(79, 70, 229, 0.09), rgba(79, 70, 229, 0.2));
+  --glow-secondary: light-dark(rgba(99, 102, 241, 0.05), rgba(99, 102, 241, 0.08));
+  --handoff-tint: light-dark(#e9ebfb, rgba(79, 70, 229, 0.16));
+  --shot-outline: light-dark(rgba(35, 44, 75, 0.15), rgba(255, 255, 255, 0.05));
+  --meta-underline: light-dark(#9cabc9, rgba(182, 194, 212, 0.3));
+  --button-shadow: 0 8px 24px light-dark(rgba(65, 53, 185, 0.19), rgba(79, 70, 229, 0.32));
+  --text-muted: light-dark(#394664, #b6c2d4);
+  --text-subtle: light-dark(#4a5876, #94a3b8);
+  --accent: light-dark(#4639c1, #4f46e5);
+  --accent-hover: light-dark(#352a9f, #4338ca);
+  --accent-text: light-dark(#4338a9, #a5b4fc);
+  --accent-border: light-dark(#b7c1eb, rgba(129, 140, 248, 0.38));
+  --shadow-lg: 0 24px 60px light-dark(rgba(41, 52, 94, 0.13), rgba(3, 6, 14, 0.65));
+  --shadow-md: 0 12px 32px light-dark(rgba(41, 52, 94, 0.10), rgba(3, 6, 14, 0.45));
   --radius-sm: 8px;
   --radius-md: 14px;
   --radius-lg: 20px;
@@ -37,35 +37,8 @@
   --font-mono: ui-monospace, "Cascadia Code", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
 }
 
-@media (prefers-color-scheme: light) {
-  :root {
-    color-scheme: light;
-    --bg: #f7f8fc;
-    --bg-elevated: #ffffff;
-    --bg-surface: #eef0fa;
-    --bg-inset: #f1f3fb;
-    --border: #d3d9eb;
-    --border-strong: #adb7d3;
-    --text: #26304b;
-    --text-strong: #141d35;
-    --text-muted: #394664;
-    --text-subtle: #4a5876;
-    --accent: #4639c1;
-    --accent-hover: #352a9f;
-    --accent-text: #4338a9;
-    --accent-border: #b7c1eb;
-    --link-hover: #302582;
-    --header-bg: rgba(247, 248, 252, 0.95);
-    --glow-primary: rgba(79, 70, 229, 0.09);
-    --glow-secondary: rgba(99, 102, 241, 0.05);
-    --handoff-tint: #e9ebfb;
-    --shot-outline: rgba(35, 44, 75, 0.15);
-    --meta-underline: #9cabc9;
-    --button-shadow: 0 6px 16px rgba(65, 53, 185, 0.19);
-    --shadow-lg: 0 20px 46px rgba(41, 52, 94, 0.13);
-    --shadow-md: 0 10px 24px rgba(41, 52, 94, 0.10);
-  }
-}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
 
 *,
 *::before,
@@ -709,15 +682,14 @@ kbd {
 }
 
 .footer-inner {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr) auto;
   align-items: flex-start;
   gap: 1.5rem 2.5rem;
 }
 
 .footer-brand {
-  max-width: 44ch;
+  max-width: 36ch;
 }
 
 .footer-brand p {
@@ -745,4 +717,28 @@ kbd {
   .section {
     scroll-margin-top: 0;
   }
+
+  .footer-inner {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 1rem;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
 }
+
+.theme-toggle:not([hidden]) {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 44px;
+  block-size: 44px;
+  flex: none;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.theme-toggle:hover { color: var(--text-strong); }
