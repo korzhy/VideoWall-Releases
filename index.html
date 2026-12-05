@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ClipTrellis — Browse, shortlist, and organize videos in folders</title>
+  <meta name="description" content="ClipTrellis is a Windows folder-based video organizer with a thumbnail grid, side-by-side preview, color labels, ratings, annotations, and drag-out handoff to your editor.">
+  <link rel="icon" href="images/cliptrellis.png" type="image/png">
+  <link rel="alternate" hreflang="en" href="index.html?lang=en">
+  <link rel="alternate" hreflang="ru" href="ru/index.html">
+  <link rel="stylesheet" href="showcase.css">
+  <script src="language.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img src="images/cliptrellis.png" alt="" width="32" height="32">
+        <span>ClipTrellis</span>
+      </a>
+
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Primary sections">
+          <a href="#workflow">Workflow</a>
+          <a href="#files">File handling</a>
+          <a href="#download">Download</a>
+        </nav>
+
+        <nav class="lang-switch" aria-label="Language">
+          <a href="index.html?lang=en" lang="en" aria-current="page" data-language="en">EN</a>
+          <a href="ru/index.html" lang="ru" hreflang="ru" data-language="ru">RU</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-copy">
+          <h1 id="hero-title">Sort through your footage before you edit</h1>
+          <p class="hero-lead">Open a folder of videos and preview each clip beside the thumbnail grid. Use color labels, ratings, and notes to pick the takes you want to bring into your editor.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/korzhy/VideoWall-Releases/releases/latest/download/VideoWall-Setup-x64-with-dotnet.exe">
+              Download for Windows
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/korzhy/VideoWall-Releases/blob/main/docs/guide.md">
+              User guide
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span>Windows x64 · .NET included</span>
+            <a href="https://github.com/korzhy/VideoWall-Releases">GitHub project</a>
+            <a href="https://github.com/korzhy/VideoWall-Releases/releases/latest">What's new</a>
+          </div>
+        </div>
+
+        <figure class="hero-figure">
+          <a class="screen-frame" href="images/workflow-en.jpg">
+              <img src="images/workflow-en.jpg" alt="Thumbnail grid with color labels and a paused clip on the right">
+            </a>
+          <figcaption>Select an image to open the full-size screenshot.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="workflow" aria-labelledby="workflow-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="workflow-title">From a folder of videos to a shortlist</h2>
+        </div>
+
+        <div class="workflow-list">
+          <article class="workflow-beat">
+            <div class="workflow-text">
+              <h3>See the whole folder</h3>
+              <p>Adjust the thumbnail grid to fit your screen. Open other folders in tabs and return to the same selection and scroll position.</p>
+            </div>
+
+            <figure class="workflow-media">
+              <a class="screen-frame" href="images/grid-en.jpg">
+                <img src="images/grid-en.jpg" alt="Full-width grid of video thumbnails grouped with colored borders" loading="lazy">
+              </a>
+            </figure>
+          </article>
+
+          <article class="workflow-beat workflow-beat--reverse">
+            <div class="workflow-text">
+              <h3>Preview clips beside the grid</h3>
+              <p>Double-click a thumbnail to open the clip. Step through the videos with <kbd>PgUp</kbd> and <kbd>PgDn</kbd> while the rest of the folder stays in view.</p>
+            </div>
+
+            <figure class="workflow-media">
+              <a class="screen-frame" href="images/preview-en.jpg">
+                <img src="images/preview-en.jpg" alt="Paused video in the preview pane beside the thumbnail grid" loading="lazy">
+              </a>
+            </figure>
+          </article>
+
+          <article class="workflow-beat">
+            <div class="workflow-text">
+              <h3>Mark the takes you want</h3>
+              <p>Group clips with color labels, sort by rating or number, and leave notes directly on the thumbnails.</p>
+            </div>
+
+            <figure class="workflow-media">
+              <a class="screen-frame" href="images/group-en.jpg">
+                <img src="images/group-en.jpg" alt="Context menu with commands for notes, numbering, and moving a color group" loading="lazy">
+              </a>
+            </figure>
+          </article>
+        </div>
+
+        <div class="handoff-band">
+          <h3>Drag your picks into your editor</h3>
+          <p>Drag selected thumbnails or the preview into an app that accepts video files, such as Clipchamp. The app receives the original file path. You can mark the clip as used after the drop.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="files" aria-labelledby="files-title">
+      <div class="container">
+        <h2 id="files-title">What happens to the originals?</h2>
+        <dl class="file-actions">
+          <div><dt>Used and Trash</dt><dd>These sections hide clips from the main grid. You can restore them or confirm permanent deletion separately.</dd></div>
+          <div><dt>Copy and move</dt><dd>Dragging a video in from Explorer copies it into the open folder. Moving a color group into a new folder moves those files on disk.</dd></div>
+        </dl>
+        <a href="https://github.com/korzhy/VideoWall-Releases/blob/main/docs/guide.md#file-handling">File handling and recovery</a>
+      </div>
+    </section>
+
+    <section class="section" id="download" aria-labelledby="download-title">
+      <div class="container">
+        <div class="download-panel">
+          <div class="download-primary">
+            <h2 id="download-title">Download ClipTrellis for Windows</h2>
+            <p>
+              Use the standard Windows x64 installer with .NET included, or choose the compact package if .NET 10 Desktop Runtime x64 is already installed on your PC.
+            </p>
+
+            <div class="download-actions">
+              <a class="btn btn-primary" href="https://github.com/korzhy/VideoWall-Releases/releases/latest/download/VideoWall-Setup-x64-with-dotnet.exe">
+                Download for Windows (x64, .NET included)
+              </a>
+              <a class="btn btn-secondary" href="https://github.com/korzhy/VideoWall-Releases/blob/main/docs/guide.md">
+                Read the user guide
+              </a>
+            </div>
+
+            <p class="installer-alt">
+              Already have .NET 10 Desktop Runtime x64?
+              <a href="https://github.com/korzhy/VideoWall-Releases/releases/latest/download/VideoWall-Setup-x64-without-dotnet.exe">Download the installer without the runtime</a>.
+            </p>
+          </div>
+
+          <ul class="details-list" aria-label="Release and system details">
+            <li>
+              <strong>System requirements</strong>
+              Windows 10 version 21H2 or later, or Windows 11 (x64). Installer filenames start with <code>VideoWall-Setup</code>.
+            </li>
+            <li>
+              <strong>Interface languages</strong>
+              English and Russian are built in under <strong>Settings → Interface language</strong> (takes effect after restarting the app).
+            </li>
+            <li>
+              <strong>Updates</strong>
+              Check directly from <strong>Settings → Check for updates</strong> or install a newer release using the same installer variant.
+            </li>
+            <li>
+              <strong>Release notes &amp; support</strong>
+              <a href="https://github.com/korzhy/VideoWall-Releases/releases/latest">Latest release notes</a> ·
+              <a href="https://github.com/korzhy/VideoWall-Releases/issues/new">Report an issue on GitHub</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <img src="images/cliptrellis.png" alt="" width="28" height="28">
+          <span>ClipTrellis</span>
+        </a>
+        <p>
+          Folder-based video browsing and shortlisting for Windows. Drag-out passes original file paths to external apps.
+        </p>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer links">
+        <a href="ru/index.html" lang="ru" hreflang="ru" data-language="ru">Русская версия</a>
+        <a href="https://github.com/korzhy/VideoWall-Releases/blob/main/docs/guide.md">User guide</a>
+        <a href="https://github.com/korzhy/VideoWall-Releases">GitHub project</a>
+        <a href="https://github.com/korzhy/VideoWall-Releases/releases/latest">Releases</a>
+        <a href="https://github.com/korzhy/VideoWall-Releases/issues/new">Issues</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
