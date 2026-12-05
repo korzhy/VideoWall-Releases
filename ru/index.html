@@ -1,213 +1,39 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ClipTrellis — Просмотр, отбор и организация видео в папках</title>
-  <meta name="description" content="ClipTrellis — программа для просмотра и отбора видео в папках на Windows: сетка миниатюр, предпросмотр рядом, цветовые метки, рейтинги, аннотации и передача роликов в видеоредактор.">
-  <link rel="icon" href="../images/cliptrellis.png" type="image/png">
-  <link rel="alternate" hreflang="en" href="../index.html?lang=en">
-  <link rel="alternate" hreflang="ru" href="index.html">
-  <link rel="stylesheet" href="../showcase.css">
-  <script src="../theme.js"></script>
-  <script src="../language.js"></script>
+  <title>ClipTrellis — Переход на новый адрес</title>
+  <link rel="canonical" href="https://korzhy.github.io/cliptrellis/ru/">
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.5;
+      margin: 2rem auto;
+      max-width: 36rem;
+      padding: 0 1rem;
+      color: #111827;
+      background: #ffffff;
+    }
+    a {
+      color: #0b57d0;
+    }
+  </style>
+  <script>
+    (function () {
+      var destination = new URL("https://korzhy.github.io/cliptrellis/ru/");
+      var current = new URL(window.location.href);
+      destination.search = current.search;
+      destination.hash = current.hash;
+      window.location.replace(destination.toString());
+    })();
+  </script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
-
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a class="brand" href="#top">
-        <img src="../images/cliptrellis.png" alt="" width="32" height="32">
-        <span>ClipTrellis</span>
-      </a>
-
-      <div class="header-controls">
-        <nav class="site-nav" aria-label="Разделы страницы">
-          <a href="#workflow">Как это работает</a>
-          <a href="#files">Файлы</a>
-          <a href="#download">Скачать</a>
-        </nav>
-
-        <nav class="lang-switch" aria-label="Выбор языка">
-          <a href="../index.html?lang=en" lang="en" hreflang="en" data-language="en">EN</a>
-          <a href="index.html" lang="ru" aria-current="page" data-language="ru">RU</a>
-        </nav>
-      </div>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="container">
-        <div class="hero-copy">
-          <h1 id="hero-title">Разберите отснятое видео до монтажа</h1>
-          <p class="hero-lead">Откройте папку с видео и смотрите ролики рядом с сеткой миниатюр. Соберите нужные дубли с помощью цветовых меток, оценок и заметок, затем передайте их в редактор.</p>
-
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="https://github.com/korzhy/VideoWall-Releases/releases/latest/download/VideoWall-Setup-x64-with-dotnet.exe">
-              Скачать для Windows
-            </a>
-            <a class="btn btn-secondary" href="https://github.com/korzhy/VideoWall-Releases/blob/main/docs/guide.ru.md">
-              Руководство пользователя
-            </a>
-          </div>
-
-          <div class="hero-meta">
-            <span>Windows x64 · .NET включён</span>
-            <a href="https://github.com/korzhy/VideoWall-Releases">Проект на GitHub</a>
-            <a href="https://github.com/korzhy/VideoWall-Releases/releases/latest">Что нового</a>
-          </div>
-        </div>
-
-        <figure class="hero-figure">
-          <a class="screen-frame" href="../images/workflow-ru.jpg">
-              <img src="../images/workflow-ru.jpg" alt="Сетка миниатюр с цветовыми метками и ролик на паузе справа">
-            </a>
-          <figcaption>Нажмите на изображение, чтобы открыть скриншот в полном размере.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="section" id="workflow" aria-labelledby="workflow-title">
-      <div class="container">
-        <div class="section-header">
-          <h2 id="workflow-title">От папки с видео до готовой подборки</h2>
-        </div>
-
-        <div class="workflow-list">
-          <article class="workflow-beat">
-            <div class="workflow-text">
-              <h3>Оцените папку целиком</h3>
-              <p>Настройте сетку миниатюр под ширину окна. Открывайте другие папки во вкладках и возвращайтесь к прежнему выделению и позиции прокрутки.</p>
-            </div>
-
-            <figure class="workflow-media">
-              <a class="screen-frame" href="../images/grid-ru.jpg">
-                <img src="../images/grid-ru.jpg" alt="Сетка миниатюр на всю ширину с группами по цветам" loading="lazy">
-              </a>
-            </figure>
-          </article>
-
-          <article class="workflow-beat workflow-beat--reverse">
-            <div class="workflow-text">
-              <h3>Просматривайте ролики рядом с сеткой</h3>
-              <p>Дважды щёлкните по миниатюре, чтобы открыть ролик. Переключайтесь между видео клавишами <kbd>PgUp</kbd> и <kbd>PgDn</kbd>, пока остальная папка остаётся на экране.</p>
-            </div>
-
-            <figure class="workflow-media">
-              <a class="screen-frame" href="../images/preview-ru.jpg">
-                <img src="../images/preview-ru.jpg" alt="Ролик на паузе в панели предпросмотра рядом с миниатюрами" loading="lazy">
-              </a>
-            </figure>
-          </article>
-
-          <article class="workflow-beat">
-            <div class="workflow-text">
-              <h3>Отметьте нужные дубли</h3>
-              <p>Группируйте ролики цветом, сортируйте по оценке или номеру и оставляйте заметки прямо на миниатюрах.</p>
-            </div>
-
-            <figure class="workflow-media">
-              <a class="screen-frame" href="../images/group-ru.jpg">
-                <img src="../images/group-ru.jpg" alt="Меню плитки с командами для аннотаций, нумерации и переноса цветовой группы" loading="lazy">
-              </a>
-            </figure>
-          </article>
-        </div>
-
-        <div class="handoff-band">
-          <h3>Перетащите выбранные ролики в редактор</h3>
-          <p>Перетащите выбранные миниатюры или ролик из предпросмотра в приложение, которое принимает видеофайлы, например в Clipchamp. Приложение получит путь к исходному файлу. После переноса ролик можно отметить как использованный.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="files" aria-labelledby="files-title">
-      <div class="container">
-        <h2 id="files-title">Что происходит с исходными файлами?</h2>
-        <dl class="file-actions">
-          <div><dt>«Использованные» и «Корзина»</dt><dd>Эти разделы скрывают ролики из основной сетки. Их можно вернуть, а удаление с диска требует отдельного подтверждения.</dd></div>
-          <div><dt>Копирование и перенос</dt><dd>При перетаскивании из Проводника видео копируется в открытую папку. Команда переноса цветовой группы перемещает файлы на диске.</dd></div>
-        </dl>
-        <a href="https://github.com/korzhy/VideoWall-Releases/blob/main/docs/guide.ru.md#работа-с-файлами">Работа с файлами и восстановление</a>
-      </div>
-    </section>
-
-    <section class="section" id="download" aria-labelledby="download-title">
-      <div class="container">
-        <div class="download-panel">
-          <div class="download-primary">
-            <h2 id="download-title">Скачайте ClipTrellis для Windows</h2>
-            <p>
-              Выберите основной установщик для Windows x64 со встроенной средой .NET или компактный вариант, если на компьютере уже установлен .NET 10 Desktop Runtime x64.
-            </p>
-
-            <div class="download-actions">
-              <a class="btn btn-primary" href="https://github.com/korzhy/VideoWall-Releases/releases/latest/download/VideoWall-Setup-x64-with-dotnet.exe">
-                Скачать для Windows (x64, .NET включён)
-              </a>
-              <a class="btn btn-secondary" href="https://github.com/korzhy/VideoWall-Releases/blob/main/docs/guide.ru.md">
-                Открыть руководство
-              </a>
-            </div>
-
-            <p class="installer-alt">
-              Уже установлен .NET 10 Desktop Runtime x64?
-              <a href="https://github.com/korzhy/VideoWall-Releases/releases/latest/download/VideoWall-Setup-x64-without-dotnet.exe">Скачать установщик без среды выполнения</a>.
-            </p>
-          </div>
-
-          <ul class="details-list" aria-label="Системные требования и сведения о релизе">
-            <li>
-              <strong>Системные требования</strong>
-              Windows 10 версии 21H2 или новее либо Windows 11 (x64). Имя файла установщика начинается с <code>VideoWall-Setup</code>.
-            </li>
-            <li>
-              <strong>Язык интерфейса</strong>
-              Русский и английский языки переключаются в разделе <strong>Настройки → Язык интерфейса</strong> (применяется после перезапуска).
-            </li>
-            <li>
-              <strong>Обновления</strong>
-              Проверка новых версий доступна через <strong>Настройки → Проверить обновления</strong>; для ручного обновления подходит тот же вариант установщика.
-            </li>
-            <li>
-              <strong>Список изменений и поддержка</strong>
-              <a href="https://github.com/korzhy/VideoWall-Releases/releases/latest">Что нового в последнем релизе</a> ·
-              <a href="https://github.com/korzhy/VideoWall-Releases/issues/new">Сообщить о проблеме на GitHub</a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
+  <main>
+    <h1>Страница ClipTrellis переехала</h1>
+    <p>Эта страница перенесена на новый адрес. Если перенаправление не сработало автоматически, воспользуйтесь ссылкой ниже:</p>
+    <p><a href="https://korzhy.github.io/cliptrellis/ru/">Открыть ClipTrellis на новом адресе</a></p>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <a class="brand" href="#top">
-          <img src="../images/cliptrellis.png" alt="" width="28" height="28">
-          <span>ClipTrellis</span>
-        </a>
-        <p>
-          Просмотр и отбор видеороликов в папках на Windows. При перетаскивании во внешние программы передаётся путь к исходному файлу.
-        </p>
-      </div>
-
-      <nav class="footer-links" aria-label="Ссылки в подвале">
-        <a href="../index.html?lang=en" lang="en" hreflang="en" data-language="en">English</a>
-        <a href="https://github.com/korzhy/VideoWall-Releases/blob/main/docs/guide.ru.md">Руководство</a>
-        <a href="https://github.com/korzhy/VideoWall-Releases">Проект на GitHub</a>
-        <a href="https://github.com/korzhy/VideoWall-Releases/releases/latest">Релизы</a>
-        <a href="https://github.com/korzhy/VideoWall-Releases/issues/new">Трекер проблем</a>
-      </nav>
-      <button class="theme-toggle" type="button" hidden>
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-             stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path></path>
-        </svg>
-      </button>
-    </div>
-  </footer>
 </body>
 </html>

@@ -4,7 +4,7 @@
 
 **[Скачать для Windows](https://github.com/korzhy/VideoWall-Releases/releases/latest/download/VideoWall-Setup-x64-with-dotnet.exe)** · x64, .NET включён
 
-[Витрина (RU)](https://korzhy.github.io/VideoWall-Releases/ru/) · [Showcase (EN)](https://korzhy.github.io/VideoWall-Releases/?lang=en) · [English](README.md) · [Руководство пользователя](docs/guide.ru.md) · [Что нового](https://github.com/korzhy/VideoWall-Releases/releases/latest)
+[Витрина (RU)](https://korzhy.github.io/cliptrellis/ru/) · [Showcase (EN)](https://korzhy.github.io/cliptrellis/?lang=en) · [English](README.md) · [Руководство пользователя](docs/guide.ru.md) · [Что нового](https://github.com/korzhy/VideoWall-Releases/releases/latest)
 
 ![Сетка миниатюр с цветовыми метками, рейтингами и номерами, две вкладки и ролик на паузе справа](images/workflow-ru.jpg)
 
